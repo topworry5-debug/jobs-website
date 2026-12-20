@@ -30,12 +30,12 @@
     "officialSourceLabel": "NTS Official Announcement: National Institute of Cardiovascular Diseases (NICVD) (Career Opportunities)",
     "description": "National Testing Service (NTS) is conducting recruitment screening for National Institute of Cardiovascular Diseases (NICVD) (Career Opportunities). Apply online before 2026-12-20.",
     "lastVerifiedDate": "December 20, 2026",
-    "scrapedAt": "2026-12-20T03:36:31.827Z",
-    "verifiedAt": "2026-12-20T03:36:31.827Z",
+    "scrapedAt": "2026-12-20T11:36:59.366Z",
+    "verifiedAt": "2026-12-20T11:36:59.366Z",
     "status": "active",
     "isLiveScraped": true,
     "dataIntegrityChecked": true,
-    "auditedAt": "2026-12-20T03:36:52.213Z",
+    "auditedAt": "2026-12-20T11:37:20.652Z",
     "firstSeenAt": "2026-12-08T01:14:02.186Z"
   },
   {
@@ -69,12 +69,12 @@
     "officialSourceLabel": "NTS Official Announcement: National Testing Service - Pakistan (Job Opportunities)",
     "description": "National Testing Service (NTS) is conducting recruitment screening for National Testing Service - Pakistan (Job Opportunities). Apply online before 2026-12-23.",
     "lastVerifiedDate": "December 20, 2026",
-    "scrapedAt": "2026-12-20T03:36:31.827Z",
-    "verifiedAt": "2026-12-20T03:36:31.827Z",
+    "scrapedAt": "2026-12-20T11:36:59.366Z",
+    "verifiedAt": "2026-12-20T11:36:59.366Z",
     "status": "active",
     "isLiveScraped": true,
     "dataIntegrityChecked": true,
-    "auditedAt": "2026-12-20T03:36:52.213Z",
+    "auditedAt": "2026-12-20T11:37:20.652Z",
     "firstSeenAt": "2026-12-09T19:56:16.640Z"
   },
   {
@@ -108,12 +108,12 @@
     "officialSourceLabel": "NTS Official Announcement: Situations Vacant (Punjab Walled Cities and Heritage Areas Authority)",
     "description": "National Testing Service (NTS) is conducting recruitment screening for Situations Vacant (Punjab Walled Cities and Heritage Areas Authority). Apply online before 2027-01-08.",
     "lastVerifiedDate": "December 20, 2026",
-    "scrapedAt": "2026-12-20T03:36:31.827Z",
-    "verifiedAt": "2026-12-20T03:36:31.827Z",
+    "scrapedAt": "2026-12-20T11:36:59.366Z",
+    "verifiedAt": "2026-12-20T11:36:59.366Z",
     "status": "active",
     "isLiveScraped": true,
     "dataIntegrityChecked": true,
-    "auditedAt": "2026-12-20T03:36:52.213Z",
+    "auditedAt": "2026-12-20T11:37:20.652Z",
     "firstSeenAt": "2026-12-17T12:20:48.562Z"
   },
   {
@@ -5069,7 +5069,7 @@
     "officialSourceLabel": "FPSC Official Portal: Situation Vacant for the posts of QA Manager and Procurement / Inventory Officer",
     "description": "Federal Public Service Commission (FPSC) announcement: Situation Vacant for the posts of QA Manager and Procurement / Inventory Officer. Apply online via official FPSC portal.",
     "lastVerifiedDate": "December 20, 2026",
-    "scrapedAt": "2026-12-20T03:36:31.784Z",
+    "scrapedAt": "2026-12-20T11:36:59.319Z",
     "verifiedAt": "2026-11-14",
     "status": "archived",
     "isLiveScraped": true,
@@ -5080,7 +5080,7 @@
     "verifiedBy": "audit 2026-11-14",
     "auditNotes": "Verified from downloaded 24-page official circular. Ticker expiryDate 2026-12-06 was wrong. 48 cases total ~278 posts across ministries, but notice header does not state grand total; vacancies kept null as per rule.",
     "dataIntegrityChecked": true,
-    "auditedAt": "2026-12-20T03:36:52.212Z",
+    "auditedAt": "2026-12-20T11:37:20.652Z",
     "firstSeenAt": "2026-12-18T17:30:50.452Z"
   }
 ]
