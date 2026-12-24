@@ -5110,7 +5110,7 @@
     "officialSourceLabel": "FPSC Official Portal: Situation Vacant for the posts of QA Manager and Procurement / Inventory Officer",
     "description": "Federal Public Service Commission (FPSC) announcement: Situation Vacant for the posts of QA Manager and Procurement / Inventory Officer. Apply online via official FPSC portal.",
     "lastVerifiedDate": "December 24, 2026",
-    "scrapedAt": "2026-12-24T04:49:52.873Z",
+    "scrapedAt": "2026-12-24T13:12:58.400Z",
     "verifiedAt": "2026-11-14",
     "status": "archived",
     "isLiveScraped": true,
@@ -5121,7 +5121,7 @@
     "verifiedBy": "audit 2026-11-14",
     "auditNotes": "Verified from downloaded 24-page official circular. Ticker expiryDate 2026-12-06 was wrong. 48 cases total ~278 posts across ministries, but notice header does not state grand total; vacancies kept null as per rule.",
     "dataIntegrityChecked": true,
-    "auditedAt": "2026-12-24T04:50:15.811Z",
+    "auditedAt": "2026-12-24T13:13:08.929Z",
     "firstSeenAt": "2026-12-18T17:30:50.452Z"
   }
 ]
