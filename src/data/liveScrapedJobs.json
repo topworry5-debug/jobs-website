@@ -30,12 +30,12 @@
     "officialSourceLabel": "NTS Official Announcement: Situations Vacant (Punjab Walled Cities and Heritage Areas Authority)",
     "description": "National Testing Service (NTS) is conducting recruitment screening for Situations Vacant (Punjab Walled Cities and Heritage Areas Authority). Apply online before 2027-01-08.",
     "lastVerifiedDate": "December 25, 2026",
-    "scrapedAt": "2026-12-25T13:01:40.031Z",
-    "verifiedAt": "2026-12-25T13:01:40.031Z",
+    "scrapedAt": "2026-12-25T22:27:43.319Z",
+    "verifiedAt": "2026-12-25T22:27:43.319Z",
     "status": "active",
     "isLiveScraped": true,
     "dataIntegrityChecked": true,
-    "auditedAt": "2026-12-25T13:02:02.759Z",
+    "auditedAt": "2026-12-25T22:28:05.156Z",
     "firstSeenAt": "2026-12-17T12:20:48.562Z"
   },
   {
@@ -69,12 +69,12 @@
     "officialSourceLabel": "NTS Official Announcement: Govt of the Punjab Health & Population Department, CAREER OPPORTUNITIES at Corporate Finance Unit (HEALTH & POPULATION DEPARTMENT)",
     "description": "National Testing Service (NTS) is conducting recruitment screening for Govt of the Punjab Health & Population Department, CAREER OPPORTUNITIES at Corporate Finance Unit (HEALTH & POPULATION DEPARTMENT). Apply online before 2027-01-05.",
     "lastVerifiedDate": "December 25, 2026",
-    "scrapedAt": "2026-12-25T13:01:40.031Z",
-    "verifiedAt": "2026-12-25T13:01:40.031Z",
+    "scrapedAt": "2026-12-25T22:27:43.319Z",
+    "verifiedAt": "2026-12-25T22:27:43.319Z",
     "status": "active",
     "isLiveScraped": true,
     "dataIntegrityChecked": true,
-    "auditedAt": "2026-12-25T13:02:02.759Z",
+    "auditedAt": "2026-12-25T22:28:05.156Z",
     "firstSeenAt": "2026-12-22T13:27:49.774Z"
   },
   {
@@ -108,12 +108,12 @@
     "officialSourceLabel": "NTS Official Announcement: Govt of the Punjab Health & Population Department, CAREER OPPORTUNITIES at Internal Audit Wing",
     "description": "National Testing Service (NTS) is conducting recruitment screening for Govt of the Punjab Health & Population Department, CAREER OPPORTUNITIES at Internal Audit Wing. Apply online before 2026-12-31.",
     "lastVerifiedDate": "December 25, 2026",
-    "scrapedAt": "2026-12-25T13:01:40.031Z",
-    "verifiedAt": "2026-12-25T13:01:40.031Z",
+    "scrapedAt": "2026-12-25T22:27:43.319Z",
+    "verifiedAt": "2026-12-25T22:27:43.319Z",
     "status": "active",
     "isLiveScraped": true,
     "dataIntegrityChecked": true,
-    "auditedAt": "2026-12-25T13:02:02.759Z",
+    "auditedAt": "2026-12-25T22:28:05.156Z",
     "firstSeenAt": "2026-12-24T22:28:24.303Z"
   },
   {
@@ -5149,7 +5149,7 @@
     "officialSourceLabel": "FPSC Official Portal: Situation Vacant for the posts of QA Manager and Procurement / Inventory Officer",
     "description": "Federal Public Service Commission (FPSC) announcement: Situation Vacant for the posts of QA Manager and Procurement / Inventory Officer. Apply online via official FPSC portal.",
     "lastVerifiedDate": "December 25, 2026",
-    "scrapedAt": "2026-12-25T13:01:39.989Z",
+    "scrapedAt": "2026-12-25T22:27:43.277Z",
     "verifiedAt": "2026-11-14",
     "status": "archived",
     "isLiveScraped": true,
@@ -5160,7 +5160,7 @@
     "verifiedBy": "audit 2026-11-14",
     "auditNotes": "Verified from downloaded 24-page official circular. Ticker expiryDate 2026-12-06 was wrong. 48 cases total ~278 posts across ministries, but notice header does not state grand total; vacancies kept null as per rule.",
     "dataIntegrityChecked": true,
-    "auditedAt": "2026-12-25T13:02:02.758Z",
+    "auditedAt": "2026-12-25T22:28:05.156Z",
     "firstSeenAt": "2026-12-18T17:30:50.452Z"
   }
 ]
